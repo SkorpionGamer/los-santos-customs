@@ -1,0 +1,30 @@
+// Supplied studio photos: p1…p5. Wide & narrow are graded crops of p4. All other art is original lettering and UI.
+export const art = {
+  "p1": "cdn/value.b613d2ce97a49b0a124c15abb2a587e4b391a8ef6a3c28861b957717e8d69fb8.webp",
+  "p2": "cdn/value.18824f2441e6c546c965ab3b1247e85578f025f49a2e573f1d9f4231dd1386de.webp",
+  "p3": "cdn/value.dad8296c123921cf0585c77f4d8f8bf3ecd9c9f92c891e010ae9f6f0806f6a31.webp",
+  "p4": "cdn/value.194dc14b05e8370d549525b2f6a665548f0f98d8f350acd9417b36357804f163.webp",
+  "p5": "cdn/value.d4f40f4c6ea3fdb2c3497dd3841ab32b643ee1af439781f17d5c25d803996aa6.webp",
+  "wide": "cdn/value.ff8dc33cdfadd58089888e50a93187c3706d9625c72486606efbc8a868cef41d.webp",
+  "narrow": "cdn/value.5c21197ff785816143bde93af9b5b99ef04872884182dd3a16c329d71fcf0057.webp",
+  "logo": "cdn/value.6525f0aaf976f24a0842a80d81cb4e9889a44408bccc59040dd2c1229e2e04df.png",
+  "heading": "cdn/value.294242d8549cb98322c0cf00430896442aa2fe956d10c1ab770e2ed07818929f.png",
+  "service": "cdn/value.8e830068ad4668856dfb32879d6eacfa06b698e32ee80442a12bc0ff5149737c.png",
+  "photos": "cdn/value.b6c37c24e13604dd2ada081f597783dd923a1afe50363890abc658aa19dc7edc.png",
+  "reviews": "cdn/value.7bd329b14fe4acb2c5f1e42ad88538176bb12f30d5ff44bedec70b7f864959b3.png",
+  "contacts": "cdn/value.497e2a95a9533206483a58bd67ab2b2df4afab485f77afb2fc0bf93f25a80a6f.png",
+  "calc": "cdn/value.b27816ecaf8177b89be8b8ad13c0401517aac9f32c1aca8ea5ff0cb794e9eecf.png",
+  "streak": "cdn/value.bda09263fdc5f88b446fd7e9b7da10314bd66254ffee22eca5772cb082d307cb.png",
+  "star": "cdn/value.a4fba1f6f66c8e051c0c10b1fce3a1c024da7dd341244f524ba30fb0cc8f1927.png",
+  "cta": "cdn/value.59189c7163bd0b6c883c1ba379e60421e1bbe3e1d17a14cef00b2b724ef8997b.png",
+  "check": "cdn/value.d684992e75106e7af87d12e139b052944cf0b303e897e4be5bbb1327bbacafc1.png",
+  "phone": "cdn/value.17471d90c7eb45f0241bb1caa6f70adf652b68bb48fbeef37f7abf1ae9da8520.png",
+  "burger": "cdn/value.e6e240251777e2f30ca8ec44af66c8843ae3da198c718b80002023db5877d42c.png",
+  "grid": "cdn/value.f26a01cb6fe94c84985aa87c899cd14f43b59a65b07b5c5f5cd343ca3e18103a.png",
+  "arrow": "cdn/value.c1c451cca272f0e617c8b3d8fe47b4302a0862464ecb92e037784e047c1c1112.png",
+  "back": "cdn/value.c8291b7363eb19fdd48716d666109bea49fed91b4dc428119663cd8eff1ef2c4.png",
+  "next": "cdn/value.462011063ed9131b7957c291e5037f3be1427253711a1cc7dd8427465f49e4f1.png",
+  "ext": "cdn/value.34dc48577e7de4e86e30f68ece80aaddcb2d38dd13ed60a551564324f097f5d7.png",
+  "close": "cdn/value.2d924651e5368c8b3f786fa768b83f2ab2c8f9bf8d893d51cc96ebdd49cc6dfc.png"
+};
+export const aspect = {"p1": 0.56125, "p2": 2.00209, "p3": 0.75, "p4": 0.75, "p5": 1.33333, "wide": 2.06897, "narrow": 0.56934, "logo": 5.45833, "heading": 1.62103, "service": 7.56667, "photos": 4.99167, "reviews": 4.8, "contacts": 5.90833, "calc": 8.675, "streak": 2.125, "star": 1.0, "cta": 4.6875, "check": 1.0, "phone": 1.0, "burger": 1.16667, "grid": 1.0, "arrow": 1.0, "back": 1.0, "next": 1.0, "ext": 1.0, "close": 1.0};
